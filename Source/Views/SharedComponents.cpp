@@ -256,7 +256,7 @@ LabelledKnob::LabelledKnob (const juce::String& name, juce::Colour colour)
     slider.setTextBoxStyle (juce::Slider::NoTextBox, false, 0, 0);
     slider.setColour (juce::Slider::rotarySliderFillColourId, colour);
     slider.setRepaintsOnMouseActivity (true);
-    slider.setScrollWheelEnabled (true);
+    slider.setScrollWheelEnabled (false);  // scrolling the rack must not move knobs
     slider.setWantsKeyboardFocus (true);   // arrow keys step the value
     slider.setTitle (name);                // spoken label for accessibility
     addAndMakeVisible (slider);

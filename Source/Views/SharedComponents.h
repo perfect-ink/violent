@@ -439,7 +439,7 @@ private:
 /** A rotary Slider driven by vertical drags only (never rotary dragging):
     dragging up raises the value and down lowers it, measured from the last
     drag position so the knob never jumps. Holding Option (or Shift) while
-    dragging gives fine control. Scroll wheel and arrow keys also step it. */
+    dragging gives fine control. Arrow keys also step it; the scroll wheel is off so scrolling the rack never moves a knob. */
 class ConstrainedKnobSlider : public juce::Slider
 {
 public:
