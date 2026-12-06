@@ -1,6 +1,6 @@
 ## Overview
 
-Violent is a JUCE 8 synth/sampler plugin (AU, VST3, and a Standalone macOS app) in C++17, built with CMake and Ninja. JUCE is pulled with `FetchContent`. Open follow-ups live in [BACKLOG.md](../../BACKLOG.md).
+Violent is a JUCE 9 synth/sampler plugin (AU, VST3, and a Standalone macOS app) in C++17, built with CMake and Ninja. JUCE is pulled with `FetchContent`. Open follow-ups live in [BACKLOG.md](../../BACKLOG.md).
 
 ### Commands
 
